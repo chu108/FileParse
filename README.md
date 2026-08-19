@@ -1,3 +1,5 @@
+
+
 <div align="center">
   <a href="https://github.com/sanmaomashi/FileParse">
     <img src="https://raw.githubusercontent.com/sanmaomashi/FileParse/main/img/1.jpg" height="400">
@@ -9,10 +11,9 @@
 
 
 
-
 ## 简介
 
-基于fastapi构建文件解析项目 支持txt文件、docx文件、doc文件、excel文件、csv文件、ppt文件、json文件、扫描pdf、非扫描pdf、图片、音频转文字、视频、html
+基于fastapi构建文件解析项目 支持txt文件、docx文件、doc文件、excel文件、csv文件、ppt文件、json文件、Markdown文件、扫描pdf、非扫描pdf、图片、音频转文字、视频、html
 
 
 
@@ -80,4 +81,3 @@ http://{{ip}}:1701/docs
 ## License
 
 Licensed under the [Apache-2.0](http://choosealicense.com/licenses/apache/) © FileParse
-
